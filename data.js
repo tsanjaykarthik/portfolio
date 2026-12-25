@@ -59,6 +59,22 @@ const PROJECTS = [
     shotRatio:'16/9',
     shots:['About section with split imagery','Services: supply, sourcing, production, design','Featured projects carousel','Company values','Projects grid with category labels','Project detail hero','Project key facts and story','News articles from the CMS','Responsive hero on tablet and mobile','Inner sections reflowed for tablet and mobile'] },
 
+  { id:'yanelis', title:'Yanelis Performance', type:'Client', badge:'Client · Miami', year:'2026', tint:'#D8C3A5',
+    tagline:'Fitness coach website redesign', client:'Yanelis Vogelsang, personal trainer and nutrition coach, via Brain Quest', role:'UI/UX design, content & build', tools:'Wix Studio, Wix Bookings',
+    live:'',
+    brief:'Redesign a coach’s website so it feels personal and credible, explains her services clearly and lets visitors book without leaving the site.',
+    points:['Audited every page against the client’s own profile and corrected unverifiable claims before any visual work.','Built a brand system in Deep Teal and Sand with Playfair Display and Montserrat.','Simplified the navigation, made Book Online a standalone button and split services into Personal Training, Nutrition Coaching and Group Fitness.','Set up Wix Bookings with service tiers, pricing and session durations confirmed by the client.','Delivered all requested revisions; the client approved the site.'],
+    stats:[{v:'3',l:'Clear service categories'},{v:'Booking',l:'Built into the site'},{v:'Approved',l:'Client sign-off'}],
+    shotRatio:'16/9' },
+
+  { id:'gofish', title:'Go Fish', type:'Client', badge:'Client · Norway', year:'2026', tint:'#EADFC8',
+    tagline:'Pre-launch website for a fishing app', client:'Go Fish, via Brain Quest', role:'UI/UX design & Wix Studio build', tools:'Wix Studio',
+    live:'',
+    brief:'Present an ambitious fishing app honestly before launch, with no users, reviews or press to point to yet.',
+    points:['Audited the site and removed fabricated testimonials, statistics, press and investor logos.','Moved the site from download buttons that led nowhere to a waitlist-first journey.','Locked a Nordic-inspired design system: ink green, sparing coral, PP Formula Condensed and Inter.','Designed 9+ pages with a shared component system and a clear “Coming to the app” label for roadmap features.','Planned around the Wix free plan’s three-form limit by giving the client two options for the waitlist form.'],
+    stats:[{v:'9+',l:'Pages designed'},{v:'Waitlist',l:'Primary action'},{v:'0',l:'Invented claims'}],
+    shotRatio:'16/9' },
+
   { id:'luma', title:'Luma Mind', type:'Personal', badge:'Personal project', year:'2025', tint:'#D7D3EA',
     tagline:'Mental health support app for depression', client:'Self-initiated', role:'UX & UI design', tools:'Figma',
     live:'https://www.figma.com/design/soX32irvIT4rC4Xezzjdjg/Luma-Mind-a-Mental-Health-Support-App-for-Depression-%7C-29.01.2025?node-id=0-1', liveLabel:'View Figma file ↗',
@@ -79,8 +95,8 @@ const PROJECTS = [
 ];
 
 const JOBS = [
-  { company:'Brain Quest Consultancy and Training', role:'UI/UX Design Intern', dates:'Apr 2026 – Now', place:'Remote', tools:'Wix Studio, Figma, HTML/CSS/JavaScript',
-    points:['Design and build production websites for international clients, owning responsive layouts, visual systems, CMS structure, reusable UI and client handover.','Redesigned lunchtimefood.ch, scoring 92 Accessibility and 96 Best Practices on PageSpeed Insights.','Delivered content and legal corrections for a Zurich Airport private-jet charter site under a no-redesign constraint, including four brand-matched HTML legal pages and SVG icon variants.','Use AI tools to research platform limits and explore directions, then verify and manually fix responsive and translation issues before delivery.'] },
+  { company:'Brain Quest Consultancy and Training', role:'UI/UX Design Intern', dates:'Apr – Dec 2026', place:'Remote', tools:'Wix Studio, Figma, HTML/CSS/JavaScript',
+    points:['Designed and built production websites for international clients, owning responsive layouts, visual systems, CMS structure, reusable UI and client handover.','Redesigned lunchtimefood.ch, scoring 92 Accessibility and 96 Best Practices on PageSpeed Insights.','Delivered content and legal corrections for a Zurich Airport private-jet charter site under a no-redesign constraint, including four brand-matched HTML legal pages and SVG icon variants.','Used AI tools to research platform limits and explore directions, then verified and manually fixed responsive and translation issues before delivery.'] },
   { company:'MIT Square / INDO-GLOBAL', role:'INDO-GLOBAL Winter Intern', dates:'Oct – Dec 2023', place:'Remote', tools:'Research and Development, Patent Documentation, Basic UI Design',
     points:['Worked in a team of two on research and development and patent documentation for a Real-Time AI-Based Voice Enhanced Chat Application for Differently Abled People.','Researched and documented the novel features of a web app designed to support communication for differently abled users, through continuous R&D and brainstorming.','Created a basic UI design for the web app to illustrate the concept.'] },
   { company:'PK Innovatives', role:'UI/UX Design Intern', dates:'Mar – Apr 2023', place:'Remote', tools:'Figma, Mobile UI',
@@ -98,7 +114,7 @@ const SKILLS = [
 
 const STATS = [
   { v:'3', l:'Design internships' },
-  { v:'3', l:'Client countries: CH, IT, US' },
+  { v:'5', l:'Client countries: CH, IT, US, NO, PH' },
   { v:'9.078', l:'CGPA, B.Tech CSE' },
 ];
 
