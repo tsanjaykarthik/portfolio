@@ -75,6 +75,14 @@ const PROJECTS = [
     stats:[{v:'9+',l:'Pages designed'},{v:'Waitlist',l:'Primary action'},{v:'0',l:'Invented claims'}],
     shotRatio:'16/9' },
 
+  { id:'montessori', title:'Montessori & Me', type:'Client', badge:'Client · Pasadena', year:'2026', tint:'#E3EAE1',
+    tagline:'Preschool website redesign', client:'Montessori & Me Preschool, via Brain Quest', role:'Web design & build', tools:'HTML, CSS, JavaScript',
+    live:'',
+    brief:'Help parents understand a bilingual, nature-based preschool and take the next step, whether that is a tour, tutoring or parent coaching.',
+    points:['Structured ten pages, from the founder’s story and teaching approach to admissions and FAQ.','Built a calm, nature-led visual system with sage tones, Cormorant Garamond and Jost.','Kept “Schedule a Tour” within reach across the site.','Created enquiry forms for tours, tutoring, coaching and events that open a pre-filled email.','Added a photo gallery with a lightbox and a responsive layout for desktop, tablet and mobile.'],
+    stats:[{v:'10',l:'Pages'},{v:'Tour',l:'Primary action'},{v:'3',l:'Screen sizes'}],
+    shotRatio:'16/9' },
+
   { id:'luma', title:'Luma Mind', type:'Personal', badge:'Personal project', year:'2025', tint:'#D7D3EA',
     tagline:'Mental health support app for depression', client:'Self-initiated', role:'UX & UI design', tools:'Figma',
     live:'https://www.figma.com/design/soX32irvIT4rC4Xezzjdjg/Luma-Mind-a-Mental-Health-Support-App-for-Depression-%7C-29.01.2025?node-id=0-1', liveLabel:'View Figma file ↗',
