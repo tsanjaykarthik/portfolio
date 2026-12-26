@@ -61,7 +61,7 @@ const PROJECTS = [
 
   { id:'yanelis', title:'Yanelis Performance', type:'Client', badge:'Client · Miami', year:'2026', tint:'#D8C3A5',
     tagline:'Fitness coach website redesign', client:'Yanelis Vogelsang, personal trainer and nutrition coach, via Brain Quest', role:'UI/UX design, content & build', tools:'Wix Studio, Wix Bookings',
-    live:'',
+    live:'https://www.yanelisperformance.com/',
     brief:'Redesign a coach’s website so it feels personal and credible, explains her services clearly and lets visitors book without leaving the site.',
     points:['Audited every page against the client’s own profile and corrected unverifiable claims before any visual work.','Built a brand system in Deep Teal and Sand with Playfair Display and Montserrat.','Simplified the navigation, made Book Online a standalone button and split services into Personal Training, Nutrition Coaching and Group Fitness.','Set up Wix Bookings with service tiers, pricing and session durations confirmed by the client.','Delivered all requested revisions; the client approved the site.'],
     stats:[{v:'3',l:'Clear service categories'},{v:'Booking',l:'Built into the site'},{v:'Approved',l:'Client sign-off'}],
@@ -69,7 +69,7 @@ const PROJECTS = [
 
   { id:'gofish', title:'Go Fish', type:'Client', badge:'Client · Norway', year:'2026', tint:'#EADFC8',
     tagline:'Pre-launch website for a fishing app', client:'Go Fish, via Brain Quest', role:'UI/UX design & Wix Studio build', tools:'Wix Studio',
-    live:'',
+    live:'https://www.gofish-app.com/',
     brief:'Present an ambitious fishing app honestly before launch, with no users, reviews or press to point to yet.',
     points:['Audited the site and removed fabricated testimonials, statistics, press and investor logos.','Moved the site from download buttons that led nowhere to a waitlist-first journey.','Locked a Nordic-inspired design system: ink green, sparing coral, PP Formula Condensed and Inter.','Designed 9+ pages with a shared component system and a clear “Coming to the app” label for roadmap features.','Planned around the Wix free plan’s three-form limit by giving the client two options for the waitlist form.'],
     stats:[{v:'9+',l:'Pages designed'},{v:'Waitlist',l:'Primary action'},{v:'0',l:'Invented claims'}],
