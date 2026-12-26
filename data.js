@@ -76,11 +76,11 @@ const PROJECTS = [
     shotRatio:'16/9' },
 
   { id:'montessori', title:'Montessori & Me', type:'Client', badge:'Client · Pasadena', year:'2026', tint:'#E3EAE1',
-    tagline:'Preschool website redesign', client:'Montessori & Me Preschool, via Brain Quest', role:'Web design & build', tools:'HTML, CSS, JavaScript',
+    tagline:'Preschool website redesign', client:'Montessori & Me Preschool, via Brain Quest', role:'Web design & build', tools:'Wix',
     live:'',
     brief:'Help parents understand a bilingual, nature-based preschool and take the next step, whether that is a tour, tutoring or parent coaching.',
-    points:['Structured ten pages, from the founder’s story and teaching approach to admissions and FAQ.','Built a calm, nature-led visual system with sage tones, Cormorant Garamond and Jost.','Kept “Schedule a Tour” within reach across the site.','Created enquiry forms for tours, tutoring, coaching and events that open a pre-filled email.','Added a photo gallery with a lightbox and a responsive layout for desktop, tablet and mobile.'],
-    stats:[{v:'10',l:'Pages'},{v:'Tour',l:'Primary action'},{v:'3',l:'Screen sizes'}],
+    points:['Organised the content around the founder’s story, teaching approach, admissions and FAQ.','Used a calm, nature-led visual style to reflect the school.','Made “Schedule a Tour” the main action for parents.','Gave tutoring and parent coaching their own clear path.'],
+    stats:[{v:'Wix',l:'Platform'},{v:'Tour',l:'Primary action'},{v:'Bilingual',l:'Spanish and English preschool'}],
     shotRatio:'16/9' },
 
   { id:'luma', title:'Luma Mind', type:'Personal', badge:'Personal project', year:'2025', tint:'#D7D3EA',
